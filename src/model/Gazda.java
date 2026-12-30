@@ -31,6 +31,15 @@ public class Gazda extends Utilizator
         return numarProprietari;
     }
 
+    public void setNumarProprietari(int numarProprietari) throws DateInvalideException
+    {
+        if(numarProprietari < 0)
+        {
+            throw new DateInvalideException("Numarul de proprietari nu poate fi negativ!");
+        }
+        this.numarProprietari = numarProprietari;
+    }
+
     public void incrementeazaProprietari()
     {
         this.numarProprietari++;

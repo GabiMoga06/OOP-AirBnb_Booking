@@ -17,6 +17,15 @@ public class Client extends Utilizator
         return this.numarRezervari;
     }
 
+    public void setNumarRezervari(int numarRezervari) throws DateInvalideException
+    {
+        if(numarRezervari < 0)
+        {
+            throw new DateInvalideException("Numarul de rezervari nu poate fi negativ!");
+        }
+        this.numarRezervari = numarRezervari;
+    }
+
     public void incrementeazaRezervari()
     {
         this.numarRezervari++;
