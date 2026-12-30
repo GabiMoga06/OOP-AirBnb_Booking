@@ -43,6 +43,12 @@ public class PlataCash implements MetodaPlata
     @Override
     public String toCsv()
     {
+        return getTipPlata() + "," + this.moneda;
+    }
+
+    @Override
+    public String toString()
+    {
         return "Plata cash | Moneda: " + this.moneda;
     }
 }
