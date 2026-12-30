@@ -9,12 +9,12 @@ public abstract class Utilizator
     private String email;
     private String telefon;
 
-    public Utilizator(int id, String nume, String email, String telefon)
+    public Utilizator(int id, String nume, String email, String telefon) throws DateInvalideException
     {
-        this.id = id;
-        this.nume = nume;
-        this.email = email;
-        this.telefon = telefon;
+        setId(id);
+        setNume(nume);
+        setEmail(email);
+        setTelefon(telefon);
     }
 
     public int getId() {
@@ -36,7 +36,7 @@ public abstract class Utilizator
 
     public void setId(int id) throws DateInvalideException
     {
-        if(id < 0)
+        if(id <= 0)
         {
             throw new DateInvalideException("Id-ul trebuie sa fie pozitiv!");
         }
